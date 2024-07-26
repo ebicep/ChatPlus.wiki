@@ -1,19 +1,24 @@
-Found in Config > Chat Tabs
+# Config 
+> Config > Chat Tabs
 
-# General
+---
+
+## General
 
 ### Enabled
 > Enables/Disables chat tabs.
 
 ### Scroll Through Tabs
-> Enables/Disables scrolling left/right to cycle through tabs.  
+> Enables/Disables _scrolling_ left/right to cycle through tabs.  
 > For when you have too many tabs and they go off screen.
 
 ### Arrow Through Tabs
-> Enables/Disables using the left/right arrow keys to cycle through tabs.  
+> Enables/Disables using the left/right _arrow keys_ to cycle through tabs.  
 > For when you have too many tabs and they go off screen.
 
-# Tabs
+---
+
+## Tabs
 
 ### Name
 > Name of the tab.
@@ -49,3 +54,10 @@ Found in Config > Chat Tabs
 > Skip other tabs if this tab is matched. Overrides Always Add.  
 > Mainly used for overriding the above option.  
 > Ex. If I have an exclusive tab with high priority for specific messages and I don't want other tab(s), with Always Add enabled, to contain it.
+
+---
+
+# Non Config
+
+### Ordering Tabs
+> You can change the order of tabs by opening your chat, then click, hold, and drag the tab to the position you want it to be in.
