@@ -31,10 +31,14 @@ Found in Config > Chat Tabs
 > Ex. The server can send the message `§9Party §8>` ![image](https://github.com/user-attachments/assets/96111430-e60a-4de1-bc2c-e2d85e5118c2), if you had the regex `^Party >.*` then a player could send the message `Party >` and it will be added to the tab. Using this option and adding the color codes to the regex will prevent that. `^§9Party §8>.*`  
 > [Link to color codes](https://htmlcolorcodes.com/minecraft-color-codes/)
 ### Auto Prefix
-> Text to prepend when sending messages in this tab.
+> Text to prepend when sending messages in this tab.  
+> Ex. I had a tab called `Party` which contains all party messages and the auto prefix `/pchat `. Whenever I type in the tab, /pchat will be automatically prepended to my messages. `hello` would become `/pchat hello`.
 
 ### Priority
-> Priority of the tab. When adding messages, tabs are sorted by highest priority first. By default, if a message got added to a tab, tabs with a lower priority will be skipped.
+> Priority of the tab. When adding messages, tabs are sorted by highest priority first. By default, if a message got added to a tab, tabs with a lower priority will be skipped.  
+> Mainly used when an incoming message can be matched to multiple tabs and you only want the message to be added to a specific tab(s).  
+> Ex. I only want `Party` messages to be added to the `Party` tab. I would set the `Party` tab higher than the `All` tab.  
+> Note: Messages that are added to a tabs will not skip other tabs with the same priority.
 
 ### Always Add
 > Always add messages to this tab regardless of priority, this tab's priority is also ignored.
