@@ -3,7 +3,9 @@ Found in Config > Chat Tabs
 ## General
 `Enabled`
 Enables/Disables chat tabs.
+
 `Scroll Through Tabs`
+
 `Arrow Through Tabs`
 
 ## Tabs
