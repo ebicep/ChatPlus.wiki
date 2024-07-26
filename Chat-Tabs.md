@@ -41,7 +41,9 @@ Found in Config > Chat Tabs
 > Note: Messages that are added to a tabs will not skip other tabs with the same priority.
 
 ### Always Add
-> Always add messages to this tab regardless of priority, this tab's priority is also ignored.
+> Always add messages to this tab regardless of priority, this tab's priority is also ignored.  
+> Mainly used for overriding the above option.  
+> Ex. I want the `All` tab to have all messages but its priority is lower than another tab(s) (assuming the message can be added to the other tab(s)). This option will ensure the message will be added to the `All` tab.   
 
 ### Skip Others
 > Skip other tabs if this tab is matched. Overrides Always Add.
