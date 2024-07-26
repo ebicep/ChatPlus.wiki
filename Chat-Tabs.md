@@ -1,3 +1,5 @@
+Chat Tabs are mainly used for grouping similar messages together, like party chat, so that they are easily accessible in one place.
+
 # Config 
 > Config > Chat Tabs
 
