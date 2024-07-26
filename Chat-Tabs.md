@@ -27,7 +27,7 @@ Found in Config > Chat Tabs
  
 ### Formatted
 > Whether to use the formatted message or the raw message.  
-> Mainly used for filtering between player and server messages since players cannot normally send messages with color.
+> Mainly used for filtering between player and server messages since players cannot normally send messages with color.  
 > Ex. The server can send the message `§9Party §8>` ![image](https://github.com/user-attachments/assets/96111430-e60a-4de1-bc2c-e2d85e5118c2), if you had the regex `^Party >.*` then a player could send the message `Party >` and it will be added to the tab. Using this option and adding the color codes to the regex will prevent that. `^§9Party §8>.*`  
 > [Link to color codes](https://htmlcolorcodes.com/minecraft-color-codes/)
 ### Auto Prefix
