@@ -1,31 +1,43 @@
 Found in Config > Chat Tabs
 
 # General
+
 ### Enabled
 > Enables/Disables chat tabs.
+
 ### Scroll Through Tabs
 > Enables/Disables scrolling left/right to cycle through tabs.  
 > For when you have too many tabs and they go off screen.
+
 ### Arrow Through Tabs
 > Enables/Disables using the left/right arrow keys to cycle through tabs.  
 > For when you have too many tabs and they go off screen.
 
 # Tabs
+
 ### Name
 > Name of the tab.
+
 ### Pattern
 > Regex Pattern
 > Represents the regex pattern to use when deciding if messages should be added to the tab.  
 > Ex. `^Party >.*` will add any message that _starts_ with `Party >` to the tab.  
 > Ex. `.*(?i)lowball.*` will add any message that _contains_ with `lowball` (ignoring lower/upper case) to the tab.  
-> [Link to test your expressions](https://regex101.com/)  
+> [Link to test your expressions](https://regex101.com/) 
+ 
 ### Formatted
-> Whether to use the formatted message or the raw message.
+> Whether to use the formatted message or the raw message.  
+> Mainly used for filtering between player and server messages since players cannot normally send messages with color.
+> Ex. The server can send the message `§9Party §8>` ![image](https://github.com/user-attachments/assets/96111430-e60a-4de1-bc2c-e2d85e5118c2), if you had the regex `^Party >.*` then a player could send the message `Party >` and it will be added to the tab. Using this option and adding the color codes to the regex will prevent that. `^§9Party §8>.*`  
+> [Link to color codes](https://htmlcolorcodes.com/minecraft-color-codes/)
 ### Auto Prefix
 > Text to prepend when sending messages in this tab.
+
 ### Priority
 > Priority of the tab. When adding messages, tabs are sorted by highest priority first. By default, if a message got added to a tab, tabs with a lower priority will be skipped.
+
 ### Always Add
 > Always add messages to this tab regardless of priority, this tab's priority is also ignored.
+
 ### Skip Others
 > Skip other tabs if this tab is matched. Overrides Always Add.
