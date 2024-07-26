@@ -16,8 +16,9 @@ Found in Config > Chat Tabs
 ### Pattern
 > Regex Pattern
 > Represents the regex pattern to use when deciding if messages should be added to the tab.  
-> Ex. `^Party >.*` will add any message that **starts** with `Party >` to the tab.  
-> Ex. `.*(?i)lowball.*` will add any message that **contains** with `lowball` (ignoring lower/upper case) to the tab.  
+> Ex. `^Party >.*` will add any message that _starts_ with `Party >` to the tab.  
+> Ex. `.*(?i)lowball.*` will add any message that _contains_ with `lowball` (ignoring lower/upper case) to the tab.  
+> [Link to test your expressions](https://regex101.com/)  
 ### Formatted
 > Whether to use the formatted message or the raw message.
 ### Auto Prefix
