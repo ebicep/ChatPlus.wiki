@@ -4,22 +4,24 @@ Found in Config > Chat Tabs
 ### Enabled
 > Enables/Disables chat tabs.
 ### Scroll Through Tabs
-> Enables/Disables scrolling left/right to cycle through tabs. For when you have too many tabs and they go off screen.
+> Enables/Disables scrolling left/right to cycle through tabs. 
+> For when you have too many tabs and they go off screen.
 ### Arrow Through Tabs
 > Enables/Disables using the left/right arrow keys to cycle through tabs. 
 > For when you have too many tabs and they go off screen.
 
 ## Tabs
 ### Name
-> Enables/Disables chat tabs.
+> Name of the tab.
 ### Pattern
-> Enables/Disables chat tabs.
+> Regex Pattern (Based on Raw Text, No style/formatting)
 ### Formatted
-> Enables/Disables chat tabs.
+> Whether to use the formatted message or the raw message.
 ### Auto Prefix
-> Enables/Disables chat tabs.
+> Text to prepend when sending messages in this tab.
 ### Priority
-> Enables/Disables chat tabs.
+> Priority of the tab. When adding messages, tabs are sorted by highest priority first. By default, if a message got added to a tab, tabs with a lower priority will be skipped.
 ### Always Add
-> Enables/Disables chat tabs.
+> Always add messages to this tab regardless of priority, this tab's priority is also ignored.
 ### Skip Others
+> Skip other tabs if this tab is matched. Overrides Always Add.
