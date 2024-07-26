@@ -14,7 +14,9 @@ Found in Config > Chat Tabs
 ### Name
 > Name of the tab.
 ### Pattern
-> Regex Pattern (Based on Raw Text, No style/formatting)
+> Regex Pattern
+> Represents the regex pattern to use when deciding if messages should be added to the tab.
+> Ex. `^Party >.*`
 ### Formatted
 > Whether to use the formatted message or the raw message.
 ### Auto Prefix
