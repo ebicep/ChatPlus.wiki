@@ -46,4 +46,6 @@ Found in Config > Chat Tabs
 > Ex. I want the `All` tab to have all messages but its priority is lower than another tab(s) (assuming the message can be added to the other tab(s)). This option will ensure the message will be added to the `All` tab.   
 
 ### Skip Others
-> Skip other tabs if this tab is matched. Overrides Always Add.
+> Skip other tabs if this tab is matched. Overrides Always Add.  
+> Mainly used for overriding the above option.  
+> Ex. If I have an exclusive tab with high priority for specific messages and I don't want other tab(s), with Always Add enabled, to contain it.
