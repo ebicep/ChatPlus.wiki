@@ -59,5 +59,9 @@
 
 # Non Config
 
+---
+
 ### Ordering Tabs
 > You can change the order of tabs by opening your chat, then click, hold, and drag the tab to the position you want it to be in.
+
+---
