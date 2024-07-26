@@ -1,6 +1,6 @@
 Found in Config > Chat Tabs
 
-## General
+# General
 ### Enabled
 > Enables/Disables chat tabs.
 ### Scroll Through Tabs
@@ -10,7 +10,7 @@ Found in Config > Chat Tabs
 > Enables/Disables using the left/right arrow keys to cycle through tabs. 
 > For when you have too many tabs and they go off screen.
 
-## Tabs
+# Tabs
 ### Name
 > Name of the tab.
 ### Pattern
