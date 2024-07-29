@@ -27,4 +27,11 @@ The Chat Plus translator can translate your messages and other player's messages
 
 ### Regex Patterns
 > This is used for automatically translating messages.  
-> Any message that matches any of your regex patterns will be auto translated to the language of the `Translate To` setting.
+> Any message that matches any of your regex patterns will be auto translated to the language of the `Translate To` setting.  
+> The matcher excludes the group 0 of the regex, this is done to only translate the text player's send and not things like their name, see example below.
+> * Pattern: Regex pattern to match messages  
+>   * Ex. `\[.*?\] \w{0,}: ` 
+>   * Would auto translate `[MVP+] coolguy: Hola, mi nombre es Joe`.  
+>   * Group 0 = `[MVP+] coolguy: `.  
+>   * Message translated = `Hola, mi nombre es Joe`.    
+> * Group Index: Group which indicates the player's name. (DEPRECATED - Unused) 
