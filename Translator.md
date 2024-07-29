@@ -34,4 +34,5 @@ The Chat Plus translator can translate your messages and other player's messages
 >   * Would auto translate `[MVP+] coolguy: Hola, mi nombre es Joe`.  
 >   * Group 0 = `[MVP+] coolguy: `.  
 >   * Message translated = `Hola, mi nombre es Joe`.    
+>   * [Link to test patterns](https://regex101.com/)
 > * Group Index: Group which indicates the player's name. (DEPRECATED - Unused) 
