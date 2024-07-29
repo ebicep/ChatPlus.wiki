@@ -1,1 +1,30 @@
 The Chat Plus translator can translate your messages and other player's messages automatically or by control clicking them.
+
+# Config 
+> Config > Translator
+
+---
+
+## General
+
+### Enabled
+> Enables/Disables the translator features.
+
+### Show Translate Text Bar Element
+> Enables/Disables the translate text bar element with the language to translate to. (Bottom right corner in chat input box)
+
+### Translate To
+> Language to translate to. (The language messages are translated to, automatically or control click)   
+> If someone types in `Spanish` and this setting is `English`, then that message would be translated to `English`.
+
+### Self Language
+> Language to use when translating your own messages. (The language you type in)   
+> If you want to translate your messages from `English` to `Spanish`, then this setting would be `English`.
+
+### Speaking Language
+> Language your messages are translated to. (The language you want to speak in)   
+> If you want to translate your messages from `English` to `Spanish`, then this setting would be `Spanish`.
+
+### Regex Patterns
+> This is used for automatically translating messages.  
+> Any message that matches any of your regex patterns will be auto translated to the language of the `Translate To` setting.
