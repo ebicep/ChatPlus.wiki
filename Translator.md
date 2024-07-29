@@ -1,0 +1,1 @@
+The Chat Plus translator can translate your messages and other player's messages automatically or by control clicking them.
