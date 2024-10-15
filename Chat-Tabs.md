@@ -67,7 +67,7 @@ Tab Name Formatter: `DM %GROUP_3%`
 Regex Formatter: `(From|To) \[.*?\]\s?%GROUP_3%:\s(.*)`   
 Auto Prefix Formatter: `/msg %GROUP_3% `  
 
-Example: 
+Example Explanation: 
 > Receive: `From [VIP+] CoolGuy: Hello World`   
 > Group 1: `From`   
 > Group 2: `[VIP+]`   
