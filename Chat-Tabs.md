@@ -65,7 +65,23 @@ Chat Tabs are mainly used for grouping similar messages together, like party cha
 Pattern: `(From|To) (\[.*?\]\s)?(\w+):\s(.*)`   
 Tab Name Formatter: `DM %GROUP_3%`   
 Regex Formatter: `(From|To) \[.*?\]\s?%GROUP_3%:\s(.*)`   
-Auto Prefix Formatter: `/msg %GROUP_3% `   
+Auto Prefix Formatter: `/msg %GROUP_3% `  
+ 
+### Skip Others on Creation
+> Skip matching other tabs if this regex is matched.
+> Ex. I receive a DM in the `All` tab but I want the DM to go into its own tab, and skip `All`.
+
+### Pattern
+> Regex Pattern
+> Represents the regex pattern to use when deciding if messages should be matched, basically the same as regular tab pattern above.
+> IMPORTANT: Make sure you use regex groups in order to correctly create the tab, see example above.
+
+### Tab Name Formatter
+> The name of the newly created tab. Use %GROUP_X%, where X is the group number, to reference the group matched from the auto tab pattern.
+
+### Auto Prefix Formatter
+> The auto prefix of the newly created tab. Use %GROUP_X%, where X is the group number, to reference the group matched from the auto tab pattern.
+
 
 ---
 
