@@ -59,7 +59,13 @@ Chat Tabs are mainly used for grouping similar messages together, like party cha
 
 ---
 
-# Non Config
+## Auto Tab Creator
+
+### Hypixel DM Example
+Pattern: `(From|To) (\\[.*?\\]\\s)?(\\w+):\\s(.*)`   
+Tab Name Formatter: `DM %GROUP_3%`   
+Regex Formatter: `(From|To) \\[.*?\\]\\s?%GROUP_3%:\\s(.*)`   
+Auto Prefix Formatter: `/msg %GROUP_3% `   
 
 ---
 
