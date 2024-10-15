@@ -74,13 +74,16 @@ Auto Prefix Formatter: `/msg %GROUP_3% `
 ### Pattern
 > Regex Pattern
 > Represents the regex pattern to use when deciding if messages should be matched, basically the same as regular tab pattern above.
-> IMPORTANT: Make sure you use regex groups in order to correctly create the tab, see example above.
+> IMPORTANT: Make sure you use regex groups in order to correctly create the tab, see example above. Use %GROUP_X%, where X is the group number, to reference the group matched from the auto tab pattern.
 
 ### Tab Name Formatter
-> The name of the newly created tab. Use %GROUP_X%, where X is the group number, to reference the group matched from the auto tab pattern.
+> The name of the newly created tab.
+
+### Pattern Formatter
+> The regex pattern of the newly created tab.
 
 ### Auto Prefix Formatter
-> The auto prefix of the newly created tab. Use %GROUP_X%, where X is the group number, to reference the group matched from the auto tab pattern.
+> The auto prefix of the newly created tab.
 
 
 ---
