@@ -93,7 +93,7 @@ Example Explanation:
 > Group 1: `Bob_123 -> You`   
 > Group 4: `Bob_123 -> You`   
 > Group 5: `Bob_123`   
-> You are allowed to stack the group indexes assuming they don't stack. Any %GROUP_X% that is not found is removed when the formatter is ran.   
+> Note: You are allowed to stack the group indexes assuming they don't stack. Any %GROUP_X% that is not found is removed when the formatter is ran.   
 > Tab Name Formatter (First part example): `DM %GROUP_3%%GROUP_5%%` > `DM Bob_123` (Group 5 not found, so it is removed ~ `DM %GROUP_3%`)   
 
 ### Skip Others on Creation
