@@ -79,10 +79,22 @@ Example Explanation:
 > Note: If you want the DM/any future DMs to ONLY go to the newly created tab, make sure you also set the priority higher than other tabs and skip others is true.   
 
 ### PvP Legacy Example
-Pattern: `\[((You -> (\w+))|((\w+) -> You))\] .*`   
+Pattern: `\[((You -> (\w+))|((\w+) -> You))\] .*` (Two parts)   
 Tab Name Formatter: `DM %GROUP_3%%GROUP_5%%`   
 Regex/Pattern Formatter: `\[((You -> %GROUP_3%%GROUP_5%)|(%GROUP_3%%GROUP_5% -> You))\] .*`   
-Auto Prefix Formatter: `/msg %GROUP_3%%GROUP_5% ` 
+Auto Prefix Formatter: `/msg %GROUP_3%%GROUP_5% `   
+
+Example Explanation: 
+> Receive: `[You -> Bob_123] Hello` (Matches first part `((You -> (\w+))`)   
+> Group 1: `You -> Bob_123`   
+> Group 2: `You -> Bob_123`   
+> Group 3: `Bob_123`   
+> Receive: `[Bob_123 -> You] Hello` (Matches second part `((\w+) -> You))`)   
+> Group 1: `Bob_123 -> You`   
+> Group 4: `Bob_123 -> You`   
+> Group 5: `Bob_123`   
+> You are allowed to stack the group indexes assuming they don't stack. Any %GROUP_X% that is not found is removed when the formatter is ran.
+> Tab Name Formatter (First part example): `DM %GROUP_3%%GROUP_5%%` > `DM Bob_123` (Group 5 not found, so it is removed ~ `DM %GROUP_3%`)   
 
 ### Skip Others on Creation
 > Skip matching other tabs if this regex is matched.
