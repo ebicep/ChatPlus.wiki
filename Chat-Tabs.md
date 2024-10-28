@@ -64,7 +64,7 @@ Chat Tabs are mainly used for grouping similar messages together, like party cha
 ### Hypixel DM Example
 Pattern: `(From|To) (\[.*?\]\s)?(\w+):\s(.*)`   
 Tab Name Formatter: `DM %GROUP_3%`   
-Regex Formatter: `(From|To) \[.*?\]\s?%GROUP_3%:\s(.*)`   
+Regex/Pattern Formatter: `(From|To) \[.*?\]\s?%GROUP_3%:\s(.*)`   
 Auto Prefix Formatter: `/msg %GROUP_3% `  
 
 Example Explanation: 
@@ -74,9 +74,15 @@ Example Explanation:
 > Group 3: `CoolGuy`   
 > Group 4: `Hello World`   
 > Tab Name Formatter: `DM %GROUP_3%` > `DM CoolGuy` (Name of new tab)   
-> Regex Formatter: `(From|To) \[.*?\]\s?%GROUP_3%:\s(.*)` > `(From|To) \[.*?\]\s?CoolGuy:\s(.*)` (The new tab will now match any message with this regex, which is any message From/To CoolGuy)   
+> Regex/Pattern Formatter: `(From|To) \[.*?\]\s?%GROUP_3%:\s(.*)` > `(From|To) \[.*?\]\s?CoolGuy:\s(.*)` (The new tab will now match any message with this regex, which is any message From/To CoolGuy)   
 > Auto Prefix Formatter: `/msg %GROUP_3% ` > `/msg CoolGuy ` (This becomes the new auto prefix for the new tab, if I type in this new tab it will send the message as a DM to CoolGuy)   
 > Note: If you want the DM/any future DMs to ONLY go to the newly created tab, make sure you also set the priority higher than other tabs and skip others is true.   
+
+### PvP Legacy Example
+Pattern: `\[((You -> (\w+))|((\w+) -> You))\] .*`   
+Tab Name Formatter: `DM %GROUP_3%%GROUP_5%%`   
+Regex/Pattern Formatter: `\[((You -> %GROUP_3%%GROUP_5%)|(%GROUP_3%%GROUP_5% -> You))\] .*`   
+Auto Prefix Formatter: `/msg %GROUP_3%%GROUP_5% ` 
 
 ### Skip Others on Creation
 > Skip matching other tabs if this regex is matched.
