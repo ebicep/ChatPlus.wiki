@@ -64,7 +64,7 @@ Chat Tabs are mainly used for grouping similar messages together, like party cha
 ### Hypixel DM Example
 Pattern: `(From|To) (\[.*?\]\s)?(\w+):\s(.*)`   
 Tab Name Formatter: `DM %GROUP_3%`   
-Regex/Pattern Formatter: `(From|To) \[.*?\]\s?%GROUP_3%:\s(.*)`   
+Regex/Pattern Formatter: `(From|To) (\[.*?\])?\s?%GROUP_3%:\s(.*)`   
 Auto Prefix Formatter: `/msg %GROUP_3% `  
 
 Example Explanation: 
