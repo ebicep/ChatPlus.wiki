@@ -1,24 +1,7 @@
 Chat Tabs are mainly used for grouping similar messages together, like party chat, so that they are easily accessible in one place.
 
 # Config 
-> Config > Chat Tabs
-
----
-
-## General
-
-### Enabled
-> Enables/Disables chat tabs.
-
-### Scroll Through Tabs
-> Enables/Disables _scrolling_ left/right to cycle through tabs.  
-> For when you have too many tabs and they go off screen.
-
-### Arrow Through Tabs
-> Enables/Disables using the left/right _arrow keys_ to cycle through tabs.  
-> For when you have too many tabs and they go off screen.
-
----
+> Config > Chat Windows/Tabs > Chat Tabs > Chat Tabs
 
 ## Tabs
 
