@@ -5,6 +5,9 @@ Chat Tabs are mainly used for grouping similar messages together, like party cha
 
 ## Tabs
 
+### Server Pattern
+> A single tab can appear/function different based on the server you are on. In order to account for that, you can create multiple `Tab Settings` for the single tab, and customize the `Server Pattern`. The tab's settings are then switched based on which `Server Pattern` matches the server's IP.
+
 ### Name
 > Name of the tab.
 
