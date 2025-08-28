@@ -1,5 +1,7 @@
 Chat Tabs are mainly used for grouping similar messages together, like party chat, so that they are easily accessible in one place.
 
+`Note: Use PCERE2flavor when testing Regex Patterns`
+
 # Config 
 > Config > Chat Windows/Tabs > Chat Tabs > Chat Tabs
 
