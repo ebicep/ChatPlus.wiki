@@ -23,8 +23,17 @@ Chat Tabs are mainly used for grouping similar messages together, like party cha
 ### Formatted
 > Whether to use the formatted message or the raw message.  
 > Mainly used for filtering between player and server messages since players cannot normally send messages with color.  
-> Ex. The server can send the message `§9Party §8>` ![image](https://github.com/user-attachments/assets/96111430-e60a-4de1-bc2c-e2d85e5118c2), if you had the regex `^Party >.*` then a player could send the message `Party >` and it will be added to the tab. Using this option and adding the color codes to the regex will prevent that. `^§9Party §8>.*`  
-> [Link to color codes](https://htmlcolorcodes.com/minecraft-color-codes/)
+> Ex. The server can send the message `§9Party §8>` ![image](https://github.com/user-attachments/assets/96111430-e60a-4de1-bc2c-e2d85e5118c2), if you had the regex `.*Party >.*` then a player could send the message `Party >` and it will be added to the tab. Using this option and adding the color codes to the regex will prevent that. `.*#5555ffParty §555555>.*`  
+> [Link to color codes](https://htmlcolorcodes.com/minecraft-color-codes/)   
+> If you want to filter for bolt/italics/etc it would look like so: `#aa0000&l&o&n&m&ktest message`, you MUST follow the ordering (color, isBold, isItalic, isUnderline, isStrikethrough, isObfuscated).   
+> Ex. if `test message is RED and BOLD` the filter would be `#ff5555&ltest message`, if `test message is UNDERLINED and OBFUSCATED` the filter would be `&n&ktest message`   
+> Color = `#000000 (hex color)`   
+> isBold = `&l`   
+> isItalic = `&o`   
+> isUnderline = `&n`   
+> isStrikethrough  = `&m`   
+> isObfuscated = `&k`   
+> Note: Everytime a message changes in format, you must redeclare the whole formatted filter. Ex. `test message 1` where `test message` is `RED` but `message` is `RED and BOLD` and `1` is `RED and BOLD and ITALIC`, then the filter would be `#ff5555test #ff5555&lmessage #ff5555&l&o1`   
 ### Auto Prefix
 > Text to prepend when sending messages in this tab.  
 > Ex. I had a tab called `Party` which contains all party messages and the auto prefix `/pchat `. Whenever I type in the tab, /pchat will be automatically prepended to my messages. `hello` would become `/pchat hello`.
