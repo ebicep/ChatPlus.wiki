@@ -1,5 +1,13 @@
 # OUTDATED : IMGUR NO LONGER PROVIDES API SUPPORT
 
+***
+
+***
+
+***
+
+***
+
 # Auto Upload Settings
 
 1. Go to https://api.imgur.com/oauth2/addclient and create a new client
@@ -19,4 +27,3 @@
 6. Sign in + Allow then use access_token value as `Secret`
 
 ![image](https://github.com/user-attachments/assets/3c0812d4-bba1-41fe-9b36-96f7f35e88d5)
-
