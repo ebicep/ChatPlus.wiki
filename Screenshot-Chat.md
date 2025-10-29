@@ -1,3 +1,5 @@
+# OUTDATED : IMGUR NO LONGER PROVIDES API SUPPORT**
+
 # Auto Upload Settings
 
 1. Go to https://api.imgur.com/oauth2/addclient and create a new client
